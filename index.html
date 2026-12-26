@@ -1,0 +1,335 @@
+<!doctype html>
+<!--
+  DESIGN GUIDELINES · as given by Vipul Anand, listed by date
+  Kept here so every agent or person who edits this page follows the same rules.
+
+  22 AUG 2026 (on record)
+  · Single-file, offline-first pages in vanilla HTML/CSS/JS. No frameworks, no CDN.
+
+  AUG–SEP 2026 (house style observed in own repos)
+  · Warm-neutral palette with clay accent; self-hosted Fraunces headings; hairline tables.
+  · Full SEO head: canonical, Open Graph, JSON-LD.
+
+  30 OCT 2026
+  · All links open in a new tab.
+  · Use asides, so the document reads as thoughtfully built.
+  · Microsoft Clarity as a switched-off placeholder.
+  · Every abbreviation shows a tooltip bubble with its full form on hover, tap or keyboard; the full form can be copied.
+  · A glossary of all abbreviations sits at the end of the page.
+  · Document the sources that yielded information and those that didn't.
+  · Mark any corrected source link with a "Link fixed" or "Link revised" pill.
+
+  THIS PAGE · 26 DEC 2026
+  · "IndianOil Petrol Pump Business Partner Guide", built from Vipul's Google Doc of the same name (checked on 26 December 2026).
+  · Covers running a non-fuel stall or kiosk at an IndianOil pump, not a fuel dealership.
+  · Dark #2E2C27 background with terracotta #C6613F accent; Fraunces served from fonts/ in this repo (SIL Open Font License 1.1).
+  · Keep the guide's wording and figures. Keep its caveat that cost figures are trade-website estimates, not IndianOil figures.
+  · Tables that scroll sideways keep their first column frozen.
+  · Public page: no personal address, phone, email, payment details, birth details or personal habits.
+-->
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IndianOil Petrol Pump Business Partner Guide (26 Dec 2026)</title>
+<meta name="description" content="A guide to running a non-fuel stall or kiosk at an IndianOil petrol pump, checked on 26 December 2026: setup budget by format, charges payable to IndianOil, a rent example, licences, business types accepted, invitations and dates, how to apply, and questions to ask before investing.">
+<meta name="keywords" content="IndianOil non-fuel retail, petrol pump stall, kiosk at petrol pump, IndianOil business partner, NFR EOI, Kisan Haat, Haryana">
+<meta name="author" content="Vipul Anand">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta name="theme-color" content="#2E2C27">
+<link rel="canonical" href="https://anandvip.github.io/indianoil/">
+<link rel="alternate" hreflang="en-IN" href="https://anandvip.github.io/indianoil/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vipul Anand — Guides">
+<meta property="og:title" content="IndianOil Petrol Pump Business Partner Guide (26 Dec 2026)">
+<meta property="og:description" content="Running a non-fuel stall or kiosk at an IndianOil pump: costs, charges, licences, business types, invitations and dates, and how to apply.">
+<meta property="og:url" content="https://anandvip.github.io/indianoil/">
+<meta property="og:locale" content="en_IN">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="IndianOil Petrol Pump Business Partner Guide (26 Dec 2026)">
+<meta name="twitter:description" content="Running a non-fuel stall or kiosk at an IndianOil pump: costs, charges, licences, business types, invitations and dates, and how to apply.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232E2C27'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23C6613F' font-family='Georgia'%3EI%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Report","name":"IndianOil Petrol Pump Business Partner Guide","headline":"IndianOil Petrol Pump Business Partner Guide","description":"A guide to running a non-fuel stall or kiosk at an IndianOil petrol pump, checked on 26 December 2026: setup budget by format, charges payable to IndianOil, rent example, licences, business types accepted, invitations and dates, how to apply, and questions to ask before investing.","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"en-IN","url":"https://anandvip.github.io/indianoil/","author":{"@type":"Person","name":"Vipul Anand"},"about":"Non-fuel retail partnerships at IndianOil petrol pumps"}
+</script>
+<!--
+  Microsoft Clarity — PLACEHOLDER, switched OFF.
+  To enable: replace YOUR_CLARITY_ID with the project ID from clarity.microsoft.com,
+  then remove the surrounding comment markers. This loads an external script, so the page
+  stops being third-party-free once enabled.
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","YOUR_CLARITY_ID");</script>
+-->
+<style>
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url("fonts/fraunces-latin-wght-normal.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --bg:#2E2C27; --bg2:#37342E; --bg3:#423E37; --line:#57524A;
+  --ink:#EFE9DF; --muted:#B9B0A2; --clay:#C6613F; --clay2:#E08A6A;
+  --ok:#8FB47A; --warn:#D9A54A;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--sans)}
+a{color:var(--clay2);text-underline-offset:.18em}
+a:hover{color:#F2A385}
+a:focus-visible,button:focus-visible,abbr:focus-visible,summary:focus-visible{outline:2px solid var(--clay);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--clay);color:#fff;padding:.5rem 1rem;z-index:10}
+.skip:focus{left:1rem}
+.top{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;padding:.8rem clamp(1rem,4vw,2.5rem);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--serif);font-weight:650;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:.9rem;flex-wrap:wrap;margin-left:auto;font-size:.93rem}
+.top nav a{color:var(--muted);text-decoration:none}
+.top nav a:hover{color:var(--ink)}
+main{max-width:56rem;margin:0 auto;padding:1.6rem clamp(1rem,4vw,2.5rem) 3rem}
+.kicker{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .5rem}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,4.5vw,2.6rem);line-height:1.15;margin:0 0 .8rem}
+h2{font-family:var(--serif);font-weight:600;font-size:1.45rem;margin:2.8rem 0 .6rem;scroll-margin-top:1rem}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem;color:var(--clay2);scroll-margin-top:1rem}
+p,ul,ol{margin:0 0 .9rem}
+li{margin-bottom:.35rem}
+.lede{font-size:1.08rem}
+.meta{font-size:.9rem;color:var(--muted)}
+.toc{font-size:.92rem;line-height:2;margin:1rem 0 0;color:var(--muted)}
+.summary{border:1px solid var(--clay);border-radius:.7rem;padding:1rem 1.2rem .3rem;margin:1.2rem 0;background:linear-gradient(180deg,rgba(198,97,63,.14),rgba(198,97,63,.04))}
+.summary h2{margin:.1rem 0 .5rem}
+aside{border-left:3px solid var(--clay);background:var(--bg2);padding:.7rem 1rem;margin:1rem 0 1.2rem;font-size:.95rem;border-radius:0 .4rem .4rem 0}
+aside .lbl{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--clay2);font-weight:700;margin-bottom:.2rem}
+.pill{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.1rem .5rem;border-radius:999px;margin-left:.35rem;vertical-align:.12em;white-space:nowrap}
+.p-fix{background:var(--bg3);color:var(--ok);border:1px solid var(--ok)}
+.p-rev{background:var(--bg3);color:var(--warn);border:1px solid var(--warn)}
+.tw{overflow-x:auto;margin:.6rem 0 1rem;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem}
+caption{text-align:left;color:var(--muted);font-size:.85rem;margin-bottom:.4rem}
+th{text-align:left;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:.45rem .8rem .5rem .6rem;border-bottom:1px solid var(--line);vertical-align:bottom}
+td{padding:.55rem .8rem .55rem .6rem;border-bottom:1px solid var(--bg3);vertical-align:top}
+td.num,th.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tw th:first-child,.tw td:first-child{position:sticky;left:0;z-index:1;background:var(--bg);border-right:2px solid var(--line);font-weight:600;min-width:8.5rem}
+.tw thead th:first-child{z-index:2}
+abbr.ab{text-decoration:underline dotted var(--clay2);text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:help;border-radius:3px}
+abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
+#abbr-tip{position:absolute;z-index:50;max-width:300px;background:#1F1D1A;color:var(--ink);border:1px solid var(--clay);border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.45;box-shadow:0 6px 24px rgba(0,0,0,.4);user-select:text;-webkit-user-select:text}
+#abbr-tip[hidden]{display:none}
+#abbr-tip .t-ab{display:block;font-weight:700;color:var(--clay2);letter-spacing:.03em;font-size:12px;margin-bottom:2px}
+#abbr-tip .t-act{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+#abbr-tip button,.copy-all{font:inherit;font-size:12px;font-weight:600;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;padding:4px 10px;cursor:pointer}
+#abbr-tip button:hover,.copy-all:hover{background:var(--bg3)}
+#abbr-tip::after{content:"";position:absolute;left:var(--ax,50%);border:7px solid transparent;transform:translateX(-50%)}
+#abbr-tip.up::after{top:100%;border-top-color:var(--clay)}
+#abbr-tip.down::after{bottom:100%;border-bottom-color:var(--clay)}
+.copy-all{margin:4px 0 10px}
+.foot{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;max-width:56rem;margin:0 auto;padding:1.2rem clamp(1rem,4vw,2.5rem) 2rem}
+.foot p{margin:.3rem 0}
+@media (max-width:480px){
+  body{font-size:16px}
+  th,td{padding:.45rem .6rem .45rem .5rem}
+  .tw th:first-child,.tw td:first-child{min-width:7rem;max-width:9.5rem}
+}
+@media print{#abbr-tip,.copy-all,.top{display:none}body{background:#fff;color:#000}a{color:#000}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#main">IndianOil business partner guide</a>
+  <nav aria-label="Sections">
+    <a href="#summary">Summary</a>
+    <a href="#costs">Costs</a>
+    <a href="#types">Business types</a>
+    <a href="#invitations">Invitations</a>
+    <a href="#apply">How to apply</a>
+    <a href="#questions">Questions</a>
+    <a href="#sources">Sources</a>
+    <a href="#glossary">Glossary</a>
+  </nav>
+</header>
+<main id="main">
+  <p class="kicker">Business option · checked on 26 December 2026</p>
+  <h1>IndianOil Petrol Pump Business Partner Guide</h1>
+  <p class="lede">Checked on 26 December 2026. Covers running a non-fuel business at an IndianOil pump, not a petrol pump dealership.</p>
+
+  <section class="summary" id="summary">
+    <h2>Summary</h2>
+    <p>A small stall or kiosk is the lowest-cost way in. Plan for roughly ₹1.5 lakh to ₹8 lakh, depending on format. IndianOil does not publish a fixed investment or rent: the applicant proposes the rent. Get a written rent figure for a named pump before spending on equipment.</p>
+  </section>
+
+  <h2 id="costs">What it costs the investor</h2>
+
+  <h3 id="budget">Setup budget by format</h3>
+  <p>These are general market estimates from trade websites, not IndianOil figures. They may differ in Haryana.</p>
+  <div class="tw"><table>
+    <thead><tr><th scope="col">Format</th><th scope="col">Estimated investment</th><th scope="col">Source</th></tr></thead>
+    <tbody>
+      <tr><td>Food cart or compact kiosk</td><td class="num">₹1.5 lakh to ₹5 lakh</td><td><a href="https://www.gurubhaiequipments.com/blogs/news/how-to-start-food-business-india" target="_blank" rel="noopener noreferrer">Gurubhai Equipments</a></td></tr>
+      <tr><td>Takeaway kiosk with equipment (Delhi <abbr class="ab" title="National Capital Region" tabindex="0">NCR</abbr>)</td><td class="num">₹5 lakh to ₹8 lakh</td><td><a href="https://kaapicraft.in/coffee-kiosk-small-cafe-cost-delhi-ncr/" target="_blank" rel="noopener noreferrer">Kaapicraft</a></td></tr>
+      <tr><td>Small café or quick service restaurant</td><td class="num">₹10 lakh to ₹20 lakh</td><td><a href="https://niralifoodmachine.com/blogs/news/cost-of-opening-a-restaurant-in-india-2026-detailed-budget" target="_blank" rel="noopener noreferrer">Nirali Food Machine</a></td></tr>
+      <tr><td>Large highway food court or dhaba</td><td>Not found</td><td>Needs a site quotation</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 id="charges">Charges payable to IndianOil</h3>
+  <p>From the <a href="https://iocl.com/uploads/EOI_DOCUMENT16062026.pdf" target="_blank" rel="noopener noreferrer">national invitation of June 2026</a>. State terms can differ.</p>
+  <div class="tw"><table>
+    <thead><tr><th scope="col">Charge</th><th scope="col">Store in a fixed space</th><th scope="col">Stall, direct sales or advertising</th></tr></thead>
+    <tbody>
+      <tr><td>Regular payment</td><td>Rent per <abbr class="ab" title="square foot" tabindex="0">sq ft</abbr> or a share of net sales, whichever is higher</td><td>Access fee, royalty, or both</td></tr>
+      <tr><td>Amount</td><td>Proposed by the applicant</td><td>Proposed by the applicant</td></tr>
+      <tr><td>Security deposit</td><td>6 months' rent</td><td>Proposed by the applicant, if any</td></tr>
+      <tr><td>Annual increase</td><td>5% for the first 5 years, 7% from year 6</td><td>Not stated</td></tr>
+      <tr><td>Agreement</td><td>5 years per site</td><td>Up to 3 years</td></tr>
+      <tr><td>Exit notice</td><td>3 months</td><td>3 months</td></tr>
+    </tbody>
+  </table></div>
+  <p>As a comparison, the November 2026 <a href="https://iocl.com/admin/uploads/DetailedEOIinEnglishwithlayouts.pdf" target="_blank" rel="noopener noreferrer">Uttar Pradesh invitation</a> for two large highway sites used a 15-year lease with a 10% increase every year.</p>
+
+  <h3 id="rent">Rent example for a 100 <abbr class="ab" title="square foot" tabindex="0">sq ft</abbr> space</h3>
+  <p>The rent rates below are assumptions to show the arithmetic. They are not IndianOil quotations, and any <abbr class="ab" title="Goods and Services Tax" tabindex="0">GST</abbr> is extra.</p>
+  <div class="tw"><table>
+    <thead><tr><th scope="col">Assumed rent per <abbr class="ab" title="square foot" tabindex="0">sq ft</abbr></th><th scope="col" class="num">Monthly rent</th><th scope="col" class="num">6-month deposit</th><th scope="col" class="num">Deposit plus first month</th></tr></thead>
+    <tbody>
+      <tr><td class="num">₹50</td><td class="num">₹5,000</td><td class="num">₹30,000</td><td class="num">₹35,000</td></tr>
+      <tr><td class="num">₹100</td><td class="num">₹10,000</td><td class="num">₹60,000</td><td class="num">₹70,000</td></tr>
+      <tr><td class="num">₹150</td><td class="num">₹15,000</td><td class="num">₹90,000</td><td class="num">₹1,05,000</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 id="running">Monthly running cost</h3>
+  <p>Kaapicraft puts the fixed costs of a Delhi <abbr class="ab" title="National Capital Region" tabindex="0">NCR</abbr> coffee kiosk at ₹68,000 to ₹93,000 a month, including rent and one or two staff. Goods cost a further 30% to 35% of sales. On those figures, the kiosk needs sales of about ₹97,000 to ₹1,43,000 a month to break even, or roughly ₹3,200 to ₹4,800 a day. A farm produce counter will have different margins and wastage, so this needs its own calculation.</p>
+
+  <h3 id="licences">Licences</h3>
+  <p>Food businesses with turnover up to ₹1.5 crore need basic <abbr class="ab" title="Food Safety and Standards Authority of India" tabindex="0">FSSAI</abbr> registration at ₹100 a year (<a href="https://www.parishrama.com/guides/fssai-registration-licence" target="_blank" rel="noopener noreferrer">fee guide</a>). The national invitation also requires valid <abbr class="ab" title="Goods and Services Tax" tabindex="0">GST</abbr> registration. Local trade licence costs in Haryana were not checked.</p>
+
+  <h2 id="types">Business types IndianOil accepts</h2>
+  <ul>
+    <li><strong>Stores:</strong> café, food court, convenience store, pharmacy, vehicle service, courier point, <abbr class="ab" title="Electric Vehicle" tabindex="0">EV</abbr> lounge.</li>
+    <li><strong>Stalls and direct sales:</strong> stall selling, product launches, car care products, assisted online ordering.</li>
+    <li><strong>Advertising:</strong> <abbr class="ab" title="Light-Emitting Diode" tabindex="0">LED</abbr> screens and hoardings.</li>
+    <li><strong>Farm produce:</strong> the 2026 <a href="https://iocl.com/uploads/GSO_NFR_EOI_Detailed_Document_28042026_under_Supplier_Notices.pdf" target="_blank" rel="noopener noreferrer">Gujarat invitation</a> lists Kisan Haat, seed store and farm equipment. This is not confirmed for Haryana.</li>
+  </ul>
+
+  <h2 id="invitations">Invitations and dates</h2>
+  <div class="tw"><table>
+    <thead><tr><th scope="col">Area</th><th scope="col">Closing date</th><th scope="col">Status on 26 December 2026</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://www.iocl.com/non-fuel-alliances" target="_blank" rel="noopener noreferrer">General application, all India</a></td><td>None shown</td><td>Form is listed on the website</td></tr>
+      <tr><td><a href="https://www.iocl.com/admin/img/files/EOIDocument14122026.pdf" target="_blank" rel="noopener noreferrer">Bihar and Jharkhand, 4 sites</a></td><td>2 January 2027</td><td>Open</td></tr>
+      <tr><td><a href="https://iocl.com/uploads/EOI_DOCUMENT16062026.pdf" target="_blank" rel="noopener noreferrer">National</a></td><td>8 July 2026</td><td>Closed</td></tr>
+      <tr><td><a href="https://iocl.com/uploads/EOI30012025.pdf" target="_blank" rel="noopener noreferrer">Delhi and Haryana</a></td><td>28 February 2025</td><td>Closed, no newer one found</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="apply">How to apply</h2>
+  <ol>
+    <li>Choose a specific pump or highway stretch and note the space available.</li>
+    <li>Fill in the <a href="https://forms.office.com/r/BCJ8PHPn5p" target="_blank" rel="noopener noreferrer">IndianOil application form</a>, or email <a href="mailto:IOCLNFR@indianoil.in" target="_blank" rel="noopener noreferrer">IOCLNFR@indianoil.in</a>.</li>
+    <li>Keep <abbr class="ab" title="Goods and Services Tax" tabindex="0">GST</abbr> registration, <abbr class="ab" title="Permanent Account Number" tabindex="0">PAN</abbr> and three years of accounts ready.</li>
+    <li>Check the <a href="https://www.iocl.com/suppliers-notices" target="_blank" rel="noopener noreferrer">supplier notices page</a> for a new Haryana invitation.</li>
+  </ol>
+
+  <h2 id="questions">Questions to ask IndianOil before investing</h2>
+  <ul>
+    <li>What rent or revenue share is expected at this pump?</li>
+    <li>Who pays for construction, the electricity connection and monthly electricity?</li>
+    <li>Does the pump dealer have to agree, and does the dealer take a share?</li>
+    <li>Is the deposit refundable, and what happens to fittings on exit?</li>
+    <li>Is Kisan Haat accepted as a category in Haryana?</li>
+  </ul>
+  <aside><span class="lbl">Before you apply</span>An application is not a dealership application, and IndianOil does not promise business to applicants. Verify any request for payment with IndianOil directly.</aside>
+
+  <h2 id="sources">Sources</h2>
+  <p class="meta">Every link in the guide, checked on 26 December 2026. No link needed correcting, so no "Link fixed" or "Link revised" pill appears. Some sites answer automated checks with a bot-verification page (403 or 307); that is not a broken link.</p>
+
+  <h3>Yielded information</h3>
+  <div class="tw"><table>
+    <thead><tr><th scope="col">Source</th><th scope="col">Used for</th><th scope="col">Link check, 26 December 2026</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://www.gurubhaiequipments.com/blogs/news/how-to-start-food-business-india" target="_blank" rel="noopener noreferrer">Gurubhai Equipments</a></td><td>Setup budget: food cart or compact kiosk</td><td>403 to automated check (bot verification); not treated as broken</td></tr>
+      <tr><td><a href="https://kaapicraft.in/coffee-kiosk-small-cafe-cost-delhi-ncr/" target="_blank" rel="noopener noreferrer">Kaapicraft: coffee kiosk cost in Delhi NCR</a></td><td>Setup budget and monthly running cost of a takeaway kiosk</td><td>Working (200)</td></tr>
+      <tr><td><a href="https://niralifoodmachine.com/blogs/news/cost-of-opening-a-restaurant-in-india-2026-detailed-budget" target="_blank" rel="noopener noreferrer">Nirali Food Machine</a></td><td>Setup budget: small café or quick service restaurant</td><td>403 to automated check (bot verification); not treated as broken</td></tr>
+      <tr><td><a href="https://iocl.com/uploads/EOI_DOCUMENT16062026.pdf" target="_blank" rel="noopener noreferrer">IndianOil national invitation, June 2026 (PDF)</a></td><td>Charges payable to IndianOil; closing date 8 July 2026</td><td>Working (200)</td></tr>
+      <tr><td><a href="https://iocl.com/admin/uploads/DetailedEOIinEnglishwithlayouts.pdf" target="_blank" rel="noopener noreferrer">IndianOil Uttar Pradesh invitation, November 2026 (PDF)</a></td><td>Comparison: 15-year lease, 10% increase every year</td><td>Working (200)</td></tr>
+      <tr><td><a href="https://www.parishrama.com/guides/fssai-registration-licence" target="_blank" rel="noopener noreferrer">Parishrama: FSSAI registration fee guide</a></td><td>FSSAI registration fee</td><td>Working (200)</td></tr>
+      <tr><td><a href="https://iocl.com/uploads/GSO_NFR_EOI_Detailed_Document_28042026_under_Supplier_Notices.pdf" target="_blank" rel="noopener noreferrer">IndianOil Gujarat invitation, 2026 (PDF)</a></td><td>Farm produce categories</td><td>Working (200)</td></tr>
+      <tr><td><a href="https://www.iocl.com/non-fuel-alliances" target="_blank" rel="noopener noreferrer">IndianOil non-fuel alliances page</a></td><td>General application, all India</td><td>307 bot-check page to automated check; not treated as broken</td></tr>
+      <tr><td><a href="https://www.iocl.com/admin/img/files/EOIDocument14122026.pdf" target="_blank" rel="noopener noreferrer">IndianOil Bihar and Jharkhand invitation (PDF)</a></td><td>Closing date 2 January 2027</td><td>Working (200)</td></tr>
+      <tr><td><a href="https://iocl.com/uploads/EOI30012025.pdf" target="_blank" rel="noopener noreferrer">IndianOil Delhi and Haryana invitation (PDF)</a></td><td>Closing date 28 February 2025</td><td>Working (200)</td></tr>
+      <tr><td><a href="https://forms.office.com/r/BCJ8PHPn5p" target="_blank" rel="noopener noreferrer">IndianOil application form (Microsoft Forms)</a></td><td>How to apply</td><td>Working (200); the short link opens the Microsoft Forms page</td></tr>
+      <tr><td><a href="https://www.iocl.com/suppliers-notices" target="_blank" rel="noopener noreferrer">IndianOil supplier notices page</a></td><td>Where to check for a new Haryana invitation</td><td>307 bot-check page to automated check; not treated as broken</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Did not yield information</h3>
+  <p>The guide does not name any source that was checked and gave no information. It records these gaps:</p>
+  <ul>
+    <li>Large highway food court or dhaba: setup cost not found; needs a site quotation.</li>
+    <li>Local trade licence costs in Haryana were not checked.</li>
+    <li>Delhi and Haryana: the invitation closed on 28 February 2025, and no newer one was found.</li>
+    <li>Farm produce categories (Kisan Haat, seed store, farm equipment) are listed in the Gujarat invitation and are not confirmed for Haryana.</li>
+  </ul>
+
+  <h2 id="glossary">Glossary</h2>
+  <p class="meta">Every abbreviation on this page is underlined with dots. Hover, tap or tab to it to see the full form, and use <b>Copy</b> to take it into your own notes.</p>
+  <button type="button" class="copy-all">Copy all abbreviations</button>
+  <div class="tw"><table id="abbr-list">
+    <thead><tr><th scope="col">Abbreviation</th><th scope="col">Full form</th></tr></thead>
+    <tbody>
+      <tr data-k="EV" data-f="Electric Vehicle"><td><strong>EV</strong></td><td>Electric Vehicle</td></tr>
+      <tr data-k="FSSAI" data-f="Food Safety and Standards Authority of India"><td><strong>FSSAI</strong></td><td>Food Safety and Standards Authority of India</td></tr>
+      <tr data-k="GST" data-f="Goods and Services Tax"><td><strong>GST</strong></td><td>Goods and Services Tax</td></tr>
+      <tr data-k="LED" data-f="Light-Emitting Diode"><td><strong>LED</strong></td><td>Light-Emitting Diode</td></tr>
+      <tr data-k="NCR" data-f="National Capital Region"><td><strong>NCR</strong></td><td>National Capital Region</td></tr>
+      <tr data-k="PAN" data-f="Permanent Account Number"><td><strong>PAN</strong></td><td>Permanent Account Number</td></tr>
+      <tr data-k="sq ft" data-f="square foot"><td><strong>sq ft</strong></td><td>square foot</td></tr>
+    </tbody>
+  </table></div>
+</main>
+<footer class="foot">
+  <p>Checked on 26 December 2026. Setup cost figures are general market estimates from trade websites, not IndianOil figures.</p>
+  <p>Source: <a href="https://github.com/anandvip/indianoil" target="_blank" rel="noopener noreferrer">github.com/anandvip/indianoil</a>.</p>
+</footer>
+
+<div id="abbr-tip" role="tooltip" hidden><span class="t-ab"></span><span class="t-full"></span>
+<span class="t-act"><button type="button" data-act="copy">Copy</button></span></div>
+<script>
+(function(){
+var tip=document.getElementById('abbr-tip'),tAb=tip.querySelector('.t-ab'),tFull=tip.querySelector('.t-full'),
+    bCopy=tip.querySelector('[data-act=copy]'),cur=null,pinned=false,hideT=null,
+    canHover=window.matchMedia&&matchMedia('(hover:hover)').matches;
+document.querySelectorAll('abbr.ab').forEach(function(a){a.dataset.full=a.getAttribute('title');a.removeAttribute('title');
+  a.setAttribute('aria-label',a.textContent+' — '+a.dataset.full);a.setAttribute('tabindex','0');});
+function copyText(t,btn,label){function done(){if(!btn)return;var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=label||o;},1300);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fallback);}else fallback();
+  function fallback(){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}}
+function place(a){var r=a.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight,dw=document.documentElement.clientWidth,
+  cx=r.left+r.width/2,left=Math.max(8,Math.min(cx-w/2,dw-w-8)),up=r.top>h+14;
+  tip.className=up?'up':'down';tip.style.left=(left+window.scrollX)+'px';
+  tip.style.top=(up?r.top+window.scrollY-h-10:r.bottom+window.scrollY+10)+'px';tip.style.setProperty('--ax',(cx-left)+'px');}
+function show(a,pin){clearTimeout(hideT);if(cur&&cur!==a)cur.classList.remove('on');cur=a;pinned=!!pin;a.classList.add('on');
+  tAb.textContent=a.textContent;tFull.textContent=a.dataset.full;bCopy.textContent='Copy';
+  tip.hidden=false;place(a);}
+function hide(){tip.hidden=true;pinned=false;if(cur)cur.classList.remove('on');cur=null;}
+document.addEventListener('mouseover',function(e){if(!canHover||pinned)return;var a=e.target.closest&&e.target.closest('abbr.ab');
+  if(a)show(a,false);else if(e.target.closest&&e.target.closest('#abbr-tip'))clearTimeout(hideT);});
+document.addEventListener('mouseout',function(e){if(!canHover||pinned)return;var a=e.target.closest&&e.target.closest('abbr.ab,#abbr-tip');
+  if(a){clearTimeout(hideT);hideT=setTimeout(hide,350);}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('abbr.ab');
+  if(a){e.preventDefault();e.stopPropagation();if(cur===a&&pinned)hide();else show(a,true);return;}
+  if(!e.target.closest('#abbr-tip'))hide();},true);
+bCopy.addEventListener('click',function(e){e.stopPropagation();if(cur)copyText(cur.textContent+' — '+cur.dataset.full,bCopy);});
+document.addEventListener('focusin',function(e){var a=e.target.closest&&e.target.closest('abbr.ab');if(a)show(a,false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')hide();
+  var a=e.target.closest&&e.target.closest('abbr.ab');if(a&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(a,true);}});
+window.addEventListener('resize',function(){if(cur)place(cur);});
+var ca=document.querySelector('.copy-all');if(ca)ca.addEventListener('click',function(){var t=[].map.call(document.querySelectorAll('#abbr-list tr[data-k]'),
+  function(r){return r.dataset.k+' — '+r.dataset.f;}).join('\n');copyText(t,ca,'Copy all abbreviations');});
+})();
+</script>
+</body>
+</html>
